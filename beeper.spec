@@ -34,7 +34,7 @@ mkdir -p %{buildroot}%{_datadir}/applications/
 cat > %{buildroot}%{_datadir}/applications/%{name}.desktop << EOF
 [Desktop Entry]
 Name=Beeper
-Exec=%{_bindir}/beeper --no-sandbox %U
+Exec=%{_bindir}/beeper 
 Terminal=false
 Type=Application
 Icon=%{name}
